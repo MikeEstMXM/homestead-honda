@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-hh-green: #00FF00;
+  --color-hh-green-dim: #00cc00;
+  --color-hh-green-dark: #009900;
+  --color-hh-green-glow: rgba(0, 255, 0, 0.15);
+  --color-hh-black: #0a0a0a;
+  --color-hh-dark: #111111;
+  --color-hh-gray: #1a1a1a;
+  --color-hh-gray-light: #2a2a2a;
+  --color-hh-gray-medium: #3a3a3a;
+  --color-hh-gray-text: #a0a0a0;
+  --color-hh-amber: #f59e0b;
+  --color-hh-red: #ef4444;
+
+  --font-heading: "Impact", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --font-body: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+}
+
+body {
+  background: var(--color-hh-black);
+  color: #ededed;
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-hh-green);
+  color: black;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-hh-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-hh-gray-medium);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hh-green-dim);
+}
+
+/* Scanline overlay for hero sections */
+.scanline-overlay {
+  position: relative;
+}
+.scanline-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.08) 2px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Neon glow effect */
+.neon-glow {
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3), 0 0 40px rgba(0, 255, 0, 0.1);
+}
+.neon-glow-sm {
+  box-shadow: 0 0 5px rgba(0, 255, 0, 0.2), 0 0 20px rgba(0, 255, 0, 0.08);
+}
+.neon-text {
+  text-shadow: 0 0 10px rgba(0, 255, 0, 0.5), 0 0 30px rgba(0, 255, 0, 0.2);
+}
