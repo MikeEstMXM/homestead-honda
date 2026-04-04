@@ -21,7 +21,7 @@
 }
 
 body {
-  background: var(--color-hh-charcoal);
+  background: var(--color-hh-black);
   color: #ededed;
   font-family: var(--font-body);
 }
